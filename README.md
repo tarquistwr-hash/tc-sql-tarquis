@@ -1,6 +1,4 @@
-![Centinela Tech](parte_2_modelo_bigquery/docs/banner.png)
-
-# Centinela Tech · Base de datos de un e-commerce de seguridad en BigQuery
+# Práctica SQL · SQL Murder Mystery y Centinela Tech
 
 Práctica de SQL en dos partes:
 
@@ -11,6 +9,8 @@ Práctica de SQL en dos partes:
 
 ## Parte 1 · SQL Murder Mystery
 
+<img src="parte_1_sql_murder_mystery/banner.png" alt="SQL Murder Mystery" width="800">
+
 Investigación de un asesinato ocurrido en *SQL City* el 15 de enero de 2018, basada en el juego de Joon Park y Cathy He ([mystery.knightlab.com](https://mystery.knightlab.com)).
 
 Partiendo del informe policial, se encadenan 14 consultas SQL —filtros, búsquedas por patrón, ordenación, uniones entre tablas y agregaciones— que cruzan testigos, socios de un gimnasio, matrículas y registros de eventos hasta identificar al asesino y, en el reto final, a quien lo contrató.
@@ -20,6 +20,8 @@ Partiendo del informe policial, se encadenan 14 consultas SQL —filtros, búsqu
 ---
 
 ## Parte 2 · Centinela Tech
+
+![Centinela Tech](parte_2_modelo_bigquery/docs/banner.png)
 
 ### El problema de negocio
 
@@ -99,6 +101,7 @@ Algunas conclusiones de las consultas de análisis ([`03_queries_verification.ip
 ```
 tc-sql-tarquis/
 ├── parte_1_sql_murder_mystery/
+│   ├── banner.png                   # imagen de la Parte 1
 │   ├── investigacion.ipynb          # investigación del caso (14 consultas)
 │   └── sql-murder-mystery.db        # base de datos SQLite del juego
 ├── parte_2_modelo_bigquery/
